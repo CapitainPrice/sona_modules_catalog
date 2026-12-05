@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "modules": [
+    {
+      "id": "chat-stream",
+      "name": "Chat - Stream",
+      "package": "chat.stream.module",
+      "hostApi": 1,
+      "versionCode": 1005,
+      "apk": "https://raw.githubusercontent.com/CapitainPrice/sona_modules_catalog/70dfecbcdb3dc624ea24057543f27f29fd9ef091/chat-stream-android-preview.apk",
+      "icon": "chat-stream.png",
+      "sha256": "a49a75dbf8b4044606e329b3517dbb5e7b25cf13e2147ef95d226f36e625e64e",
+      "signerSha256": "3c05a310a067e7a7adac7cda88e637897bba29b3e371a633d698d4d29aa67860"
+    }
+  ],
+  "desktopModules": []
+}
